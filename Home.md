@@ -1,13 +1,12 @@
 <br>
 <br>
 
-<div class="text-gray-dark mb-2">
-  .text-gray-dark on white
-</div>
++( Venisons dear isn't it? )+
 
-<div class="text-blue mb-2">
-  .text-blue on white
-</div>
+- (red)
++ (green)
+! (orange)
+# (gray)
 
 + Welcome to BlueXolo Wiki a place where you will discover...
 
