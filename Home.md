@@ -26,3 +26,4 @@
 <br>
 
 ## Features under development
+[Features under development](https://github.com/IBM/BlueXolo/wiki/Development-in-Progress)
