@@ -16,5 +16,5 @@
 
 <br>
 
-## Find here BlueXolo RoadMap
+## Find here BlueXolo Roadmap
 [BlueXolo Roadmap](https://github.com/IBM/BlueXolo/wiki/BlueXolo-Roadmap)
