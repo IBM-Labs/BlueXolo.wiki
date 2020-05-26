@@ -1,7 +1,19 @@
 <br>
 <br>
 
-# Welcome to BlueXolo Wiki a place where you will discover...
+<div class="text-gray-dark mb-2">
+  .text-gray-dark on white
+</div>
+
+<div class="text-blue mb-2">
+  .text-blue on white
+</div>
+
++ Welcome to BlueXolo Wiki a place where you will discover...
+
+<div class="text-purple">
+  This text is purple, <a href="#" class="text-inherit">including the link</a>
+</div>
 
 
 * ### Roadmap of BlueXolo
