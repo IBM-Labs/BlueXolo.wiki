@@ -1,11 +1,7 @@
 <br>
 <br>
 
-+ Welcome to BlueXolo Wiki a place where you will discover...
-
-<div class="text-purple">
-  This text is purple, <a href="#" class="text-inherit">including the link</a>
-</div>
+# Welcome to BlueXolo Wiki a place where you will discover...
 
 
 * ### Roadmap of BlueXolo
@@ -22,3 +18,5 @@
 
 ## Find here BlueXolo Roadmap
 [BlueXolo Roadmap](https://github.com/IBM/BlueXolo/wiki/BlueXolo-Roadmap)
+
+<br>
