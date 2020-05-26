@@ -20,3 +20,9 @@
 [BlueXolo Roadmap](https://github.com/IBM/BlueXolo/wiki/BlueXolo-Roadmap)
 
 <br>
+
+## Current Features available
+
+<br>
+
+## Features under development
