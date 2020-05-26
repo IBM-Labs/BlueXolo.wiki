@@ -1,10 +1,9 @@
 _# Welcome to the BlueXolo wiki!_
 
+## What is BlueXolo?
 
 ***
 
-
-## What is BlueXolo?
 
 * ### Open Source Project
 * ### Web application aimed to handle command line test automation as graphical drag&drop actions.
@@ -13,6 +12,9 @@ _# Welcome to the BlueXolo wiki!_
 
 
 ## Main Characteristics
+
+***
+
 * ### BlueXolo has the capability to import the Operative System, Robot Framework, External libraries and Specific product commands and their documentation.
 * ### BlueXolo allows the creation of Keywords and Test Scripts Elements by a drag and drop interface
 * ### BlueXolo has the ability to share the Test cases between users of the framework.
