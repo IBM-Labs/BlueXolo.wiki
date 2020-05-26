@@ -1,2 +1,1 @@
-_# Welcome to the BlueXolo wiki!_
-
+BlueXolo Overview
