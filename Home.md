@@ -1,8 +1,10 @@
 _# Welcome to the BlueXolo wiki!_
 
 
+***
 
-<p style = "color:blue;" ## What is BlueXolo?</p>
+
+## What is BlueXolo?
 
 * ### Open Source Project
 * ### Web application aimed to handle command line test automation as graphical drag&drop actions.
