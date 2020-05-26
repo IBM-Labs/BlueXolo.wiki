@@ -8,10 +8,9 @@ Development in Progress with collaboration between IBM and University of Guadala
 * Implement the capability to Import an existing Robot Test Cases to the framework.
 * Implement the capability to export an existing Test Cases to an external repository.
 
-Collaborators:<br>
-IBM Collaborators<br>
-
-University of Guadalajara collaborators<br><br>
+## Collaborators:<br>
+### IBM Collaborators<br>
+### University of Guadalajara collaborators<br>
 [Santiago](https://github.com/snvc00)<br>
 [Raul](https://github.com/raaul19)<br>
 [Luis Angel](https://github.com/filus-1)<br>
