@@ -1,13 +1,13 @@
-**# ### Welcome to the BlueXolo wiki!**
+**# Welcome to the BlueXolo wiki!**
 
 ***
 
 ## What is BlueXolo?
 
-### Open Source Project
-### Web application aimed to handle command line test automation as graphical drag&drop actions.
-### Eases keyword creation to be used in complex test suites running in Continuous Integration environments.
-### Made in Mexico.
+* ### Open Source Project
+* ### Web application aimed to handle command line test automation as graphical drag&drop actions.
+* ### Eases keyword creation to be used in complex test suites running in Continuous Integration environments.
+* ### Made in Mexico.
 
 
 ## Main Characteristics
