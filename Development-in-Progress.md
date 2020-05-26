@@ -1,4 +1,4 @@
-Development in Progress with collaboration of students of University of Guadalajara, "CUCEI", UNIVERSITY CENTER FOR EXACT SCIENCE AND ENGINEERING
+Development in Progress with collaboration between IBM and University of Guadalajara, students from "CUCEI", UNIVERSITY CENTER FOR EXACT SCIENCE AND ENGINEERING
 
 
 # Release 3.1.1
@@ -9,4 +9,14 @@ Development in Progress with collaboration of students of University of Guadalaj
 * Implement the capability to export an existing Test Cases to an external repository.
 
 Collaborators:<br>
-[Santiago Valle](https://github.com/snvc00)
+IBM Collaborators<br>
+
+University of Guadalajara collaborators<br><br>
+[Santiago](https://github.com/snvc00)<br>
+[Raul](https://github.com/raaul19)<br>
+[Luis Angel](https://github.com/filus-1)<br>
+[Eslavi](https://github.com/haloxito1819)<br>
+[Eduardo](https://github.com/EdR13)<br>
+[Gerardo](https://github.com/PanAMD)<br>
+[Daniel](https://github.com/Daniel-Ruiz-Gtz)<br>
+
