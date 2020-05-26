@@ -15,4 +15,6 @@
 [BlueXolo Overview](https://github.com/IBM/BlueXolo/wiki/Welcome-to-%22BlueXolo%22-Open-Source-Tool)
 
 <br>
+
 ## Find here BlueXolo RoadMap
+[BlueXolo Roadmap](https://github.com/IBM/BlueXolo/wiki/BlueXolo-Roadmap)
