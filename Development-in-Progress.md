@@ -27,4 +27,9 @@ Development in Progress with collaboration between IBM and University of Guadala
 [Gerardo](https://github.com/PanAMD)<br>
 [Daniel](https://github.com/Daniel-Ruiz-Gtz)<br>
 
+### Mentoring and support from:
+[Adolfo](https://github.com/capikp), Benchmark company<br>
+
+
+
 
