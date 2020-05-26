@@ -10,6 +10,14 @@ Development in Progress with collaboration between IBM and University of Guadala
 
 ## Collaborators:<br>
 ### IBM Collaborators<br>
+[Ulises](https://github.com/ulibn)<br>
+[Fernando](https://github.com/fquinteroa)<br>
+[Victor](https://github.com/ivicman)<br>
+[Griselda](https://github.com/fquinteroa)<br>
+[Arianne]()<br>
+[Moises]()<br>
+
+
 ### University of Guadalajara collaborators<br>
 [Santiago](https://github.com/snvc00)<br>
 [Raul](https://github.com/raaul19)<br>
@@ -18,4 +26,5 @@ Development in Progress with collaboration between IBM and University of Guadala
 [Eduardo](https://github.com/EdR13)<br>
 [Gerardo](https://github.com/PanAMD)<br>
 [Daniel](https://github.com/Daniel-Ruiz-Gtz)<br>
+
 
