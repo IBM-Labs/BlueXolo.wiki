@@ -23,7 +23,10 @@
 
 ## Current Features available
 [Last added features](https://github.com/IBM/BlueXolo/wiki/Last-added--Features)
+
 <br>
 
 ## Features under development
 [Features under development](https://github.com/IBM/BlueXolo/wiki/Development-in-Progress)
+
+<br>
