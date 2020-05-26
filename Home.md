@@ -4,8 +4,8 @@
 # Welcome to BlueXolo Wiki a place where you will discover...
 
 
-* ### Find The Roadmap of BlueXolo
-* ### Know what are the new features already implemented
+* ### Roadmap of BlueXolo
+* ### What are the new features already implemented
 * ### What is comming soon
 
 <br>
