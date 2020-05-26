@@ -5,7 +5,7 @@
 
 
 * ### Roadmap of BlueXolo
-* ### What are the new features already implemented
+* ### What are the new features available
 * ### What is comming soon
 
 <br>
