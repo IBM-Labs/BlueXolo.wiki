@@ -1,13 +1,6 @@
 <br>
 <br>
 
-+( Venisons dear isn't it? )+
-
-- (red)
-+ (green)
-! (orange)
-# (gray)
-
 + Welcome to BlueXolo Wiki a place where you will discover...
 
 <div class="text-purple">
