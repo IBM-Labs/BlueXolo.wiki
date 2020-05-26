@@ -1,6 +1,6 @@
-**# Welcome to the BlueXolo wiki!**
+_# Welcome to the BlueXolo wiki!_
 
-***
+
 
 ## What is BlueXolo?
 
