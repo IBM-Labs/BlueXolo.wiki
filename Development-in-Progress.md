@@ -9,3 +9,4 @@ Development in Progress with collaboration of students of University of Guadalaj
 * Implement the capability to export an existing Test Cases to an external repository.
 
 Collaborators:
+[Santiago Valle](https://github.com/snvc00)
