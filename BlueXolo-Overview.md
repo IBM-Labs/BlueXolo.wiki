@@ -18,4 +18,4 @@
 * ### BlueXolo has the ability to share the Test cases between users of the framework.
 * ### BlueXolo has the capability to be integrated with Jenkins to follow a continues integration model.
 * ### BlueXolo is a Web service that can be accessed from any dispositive with a web browser.
-* ### BlueXolo is compatible with MAC, UNIX OS Linux/AIX/ as well as Windows.  test
+* ### BlueXolo is compatible with MAC, UNIX OS Linux/AIX/ as well as Windows.
